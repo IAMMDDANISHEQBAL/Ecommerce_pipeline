@@ -1,2 +1,18 @@
-name:Continuous Integration
-on:
+name: Continuous Integration  #this is jst a name
+on:                           #triggers run only when changes are to the master
+  push:
+    branches:
+      - master
+
+jobs:                 #define the jobs the workflow will run
+  build:
+    runs-on: ubuntu-latest   #defines the type of runner machine where the job will execute
+    steps:
+      - uses: actions/checkout@v4 # it downloads the respository to the runner machine
+      - name:  Set up JDK
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+      - name: maven build
+        run: mvn clean install
