@@ -21,7 +21,7 @@ jobs:                 #define the jobs the workflow will run
         with:
           aws-access-key-id: ${{ secrets.PUBACCESKEY}}
           aws-secret-access-key: ${{ secrets.ACCESSKEY}}
-          aws-region: us-east-1
+          aws-region: eu-north-1
 
       - name: Login to Amazon ECR
         id: login-ecr
