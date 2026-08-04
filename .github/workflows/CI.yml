@@ -19,8 +19,8 @@ jobs:                 #define the jobs the workflow will run
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v1
         with:
-          aws-access-key-id: ${{ secrets.AKIAS35SBS62AEPXZEU6 }}
-          aws-secret-access-key: ${{ secrets.RhhfjPggN1v/AapmS51ZnoITwaH8wrvLS+oRyPqj }}
+          aws-access-key-id: ${{ secrets.AKIAS35SBS62AEPXZEU6}}
+          aws-secret-access-key: ${{ secrets.RhhfjPggN1v/AapmS51ZnoITwaH8wrvLS+oRyPqj}}
           aws-region: us-east-1
 
       - name: Login to Amazon ECR
